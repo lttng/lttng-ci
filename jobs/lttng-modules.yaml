@@ -23,6 +23,7 @@
           branches:
             - "refs/heads/{mversion}"
           shallow-clone: true
+          depth: 100
           fastpoll: true
           basedir: src/lttng-modules
           wipe-workspace: false

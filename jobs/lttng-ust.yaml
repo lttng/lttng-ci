@@ -388,6 +388,7 @@
       - git:
           <<: *lttng-ust_scm_git_default
           shallow-clone: true
+          depth: 100
           do-not-fetch-tags: true
     triggers: &lttng-ust_dev_review_triggers
       - gerrit: &lttng-ust_trigger_gerrit_defaults

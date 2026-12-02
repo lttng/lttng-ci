@@ -135,6 +135,7 @@
       - git:
           <<: *lttng-tools_scm_git_default
           shallow-clone: true
+          depth: 100
           do-not-fetch-tags: true
     triggers: !j2-yaml: |
       {% if enable_gerrit_trigger %}

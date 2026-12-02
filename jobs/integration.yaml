@@ -79,6 +79,7 @@
           skip-tag: true
           {% if review %}
           shallow-clone: true
+          depth: 100
           do-not-fetch-tags: true
           {% endif %}
 
